@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a160e,50:c2410c,100:1a160e&height=140&section=header&text=&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:081224,50:39D5E8,100:E9EEE8&height=140&section=header&text=&animation=fadeIn" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=32&duration=2800&pause=1200&color=C2410C&center=true&vCenter=true&width=960&lines=Adem+Guedri;AI+Systems;Agentic+AI+%26+Multi-Agent+Systems;Machine+Learning;Backend+for+AI" alt="Typing SVG" />
 
@@ -259,6 +259,6 @@ Strengthening:
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a160e,50:c2410c,100:1a160e&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:081224,50:39D5E8,100:E9EEE8&height=120&section=footer" width="100%"/>
 
 </div>
